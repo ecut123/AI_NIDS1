@@ -1,0 +1,30 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/ai_nids?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 50MB
+  sql:
+    init:
+      mode: always
+
+jwt:
+  secret: 1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef
+  expire: 86400000
+
+ai:
+  service:
+    predict-url: http://127.0.0.1:8001/predict
+    batch-url: http://127.0.0.1:8001/batch_predict
+    health-url: http://127.0.0.1:8001/health

@@ -1,0 +1,42 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+run_logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+ENV/
+
+# Python model artifacts
+ai_service/models/
+
+# Node / frontend
+node_modules/
+dist/
+.vite/
+
+# Java / Maven
+target/
+*.class
+
+# Build / temp
+tmp/
+temp/
+*.tmp
+
+# Local datasets
+data/CIC_IDS2017/
